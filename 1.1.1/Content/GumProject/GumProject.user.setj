@@ -1,0 +1,12 @@
+{
+  "TreeViewState": {
+    "ExpandedNodes": [
+      "Screens",
+      "Screens/StoreMenu",
+      "Screens/StoreMenu/InventoryPage",
+      "Components",
+      "Components/ItemSlot",
+      "Components/StoreTile"
+    ]
+  }
+}

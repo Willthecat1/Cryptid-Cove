@@ -1,0 +1,1090 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScreenSave xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <Name>SettingsMenu</Name>
+  <State>
+    <Name>Default</Name>
+    <Variable Type="int" Name="BackgroundInstance.Blue" SetsValue="true">
+      <Value xsi:type="xsd:int">28</Value>
+    </Variable>
+    <Variable Type="int" Name="BackgroundInstance.Green" SetsValue="true">
+      <Value xsi:type="xsd:int">18</Value>
+    </Variable>
+    <Variable Type="float" Name="BackgroundInstance.Height" SetsValue="true">
+      <Value xsi:type="xsd:float">3034</Value>
+    </Variable>
+    <Variable Type="int" Name="BackgroundInstance.Red" SetsValue="true">
+      <Value xsi:type="xsd:int">15</Value>
+    </Variable>
+    <Variable Type="bool" Name="BackgroundInstance.Visible" SetsValue="true">
+      <Value xsi:type="xsd:boolean">true</Value>
+    </Variable>
+    <Variable Type="float" Name="BackgroundInstance.Width" SetsValue="true">
+      <Value xsi:type="xsd:float">4706</Value>
+    </Variable>
+    <Variable Type="float" Name="BackgroundInstance.X" SetsValue="true">
+      <Value xsi:type="xsd:float">-2716</Value>
+    </Variable>
+    <Variable Type="PositionUnitType" Name="BackgroundInstance.XUnits" SetsValue="true">
+      <Value xsi:type="xsd:int">6</Value>
+    </Variable>
+    <Variable Type="float" Name="BackgroundInstance.Y" SetsValue="true">
+      <Value xsi:type="xsd:float">-1496</Value>
+    </Variable>
+    <Variable Type="PositionUnitType" Name="BackgroundInstance.YUnits" SetsValue="true">
+      <Value xsi:type="xsd:int">7</Value>
+    </Variable>
+    <Variable IsFont="true" Type="string" Name="Control.Font" SetsValue="true">
+      <Value xsi:type="xsd:string">Bahnschrift SemiBold</Value>
+    </Variable>
+    <Variable Type="float" Name="Control.FontScale" SetsValue="true">
+      <Value xsi:type="xsd:float">2</Value>
+    </Variable>
+    <Variable Type="float" Name="Control.Height" SetsValue="true">
+      <Value xsi:type="xsd:float">100</Value>
+    </Variable>
+    <Variable Type="DimensionUnitType" Name="Control.HeightUnits" SetsValue="true">
+      <Value xsi:type="xsd:int">1</Value>
+    </Variable>
+    <Variable Type="HorizontalAlignment" Name="Control.HorizontalAlignment" SetsValue="true">
+      <Value xsi:type="xsd:int">1</Value>
+    </Variable>
+    <Variable Type="float" Name="Control.LineHeightMultiplier" SetsValue="true">
+      <Value xsi:type="xsd:float">2</Value>
+    </Variable>
+    <Variable Type="string" Name="Control.Parent" SetsValue="true">
+      <Value xsi:type="xsd:string">ControlsEntry</Value>
+    </Variable>
+    <Variable Type="string" Name="Control.Text" SetsValue="true">
+      <Value xsi:type="xsd:string">Controls
+
+
+
+</Value>
+    </Variable>
+    <Variable Type="bool" Name="Control.UseFontSmoothing" SetsValue="true">
+      <Value xsi:type="xsd:boolean">false</Value>
+    </Variable>
+    <Variable Type="VerticalAlignment" Name="Control.VerticalAlignment" SetsValue="true">
+      <Value xsi:type="xsd:int">0</Value>
+    </Variable>
+    <Variable Type="float" Name="Control.Width" SetsValue="true">
+      <Value xsi:type="xsd:float">100</Value>
+    </Variable>
+    <Variable Type="DimensionUnitType" Name="Control.WidthUnits" SetsValue="true">
+      <Value xsi:type="xsd:int">1</Value>
+    </Variable>
+    <Variable Type="float" Name="Control.X" SetsValue="true">
+      <Value xsi:type="xsd:float">0</Value>
+    </Variable>
+    <Variable Type="HorizontalAlignment" Name="Control.XOrigin" SetsValue="true">
+      <Value xsi:type="xsd:int">1</Value>
+    </Variable>
+    <Variable Type="PositionUnitType" Name="Control.XUnits" SetsValue="true">
+      <Value xsi:type="xsd:int">6</Value>
+    </Variable>
+    <Variable Type="float" Name="Control.Y" SetsValue="true">
+      <Value xsi:type="xsd:float">0</Value>
+    </Variable>
+    <Variable Type="VerticalAlignment" Name="Control.YOrigin" SetsValue="true">
+      <Value xsi:type="xsd:int">1</Value>
+    </Variable>
+    <Variable Type="PositionUnitType" Name="Control.YUnits" SetsValue="true">
+      <Value xsi:type="xsd:int">7</Value>
+    </Variable>
+    <Variable Type="float" Name="ControlLeft1.Height" SetsValue="true">
+      <Value xsi:type="xsd:float">24</Value>
+    </Variable>
+    <Variable Type="string" Name="ControlLeft1.Text" SetsValue="true">
+      <Value xsi:type="xsd:string">Cancel</Value>
+    </Variable>
+    <Variable Type="bool" Name="ControlLeft1.Visible" SetsValue="true">
+      <Value xsi:type="xsd:boolean">false</Value>
+    </Variable>
+    <Variable Type="float" Name="ControlLeft1.Width" SetsValue="true">
+      <Value xsi:type="xsd:float">430</Value>
+    </Variable>
+    <Variable Type="float" Name="ControlLeft1.X" SetsValue="true">
+      <Value xsi:type="xsd:float">-445</Value>
+    </Variable>
+    <Variable Type="PositionUnitType" Name="ControlLeft1.XUnits" SetsValue="true">
+      <Value xsi:type="xsd:int">6</Value>
+    </Variable>
+    <Variable Type="float" Name="ControlLeft1.Y" SetsValue="true">
+      <Value xsi:type="xsd:float">-135</Value>
+    </Variable>
+    <Variable Type="PositionUnitType" Name="ControlLeft1.YUnits" SetsValue="true">
+      <Value xsi:type="xsd:int">7</Value>
+    </Variable>
+    <Variable Type="float" Name="ControlLeft10.Height" SetsValue="true">
+      <Value xsi:type="xsd:float">24</Value>
+    </Variable>
+    <Variable Type="string" Name="ControlLeft10.Text" SetsValue="true">
+      <Value xsi:type="xsd:string">Advance Time</Value>
+    </Variable>
+    <Variable Type="bool" Name="ControlLeft10.Visible" SetsValue="true">
+      <Value xsi:type="xsd:boolean">false</Value>
+    </Variable>
+    <Variable Type="float" Name="ControlLeft10.Width" SetsValue="true">
+      <Value xsi:type="xsd:float">430</Value>
+    </Variable>
+    <Variable Type="float" Name="ControlLeft10.X" SetsValue="true">
+      <Value xsi:type="xsd:float">-445</Value>
+    </Variable>
+    <Variable Type="PositionUnitType" Name="ControlLeft10.XUnits" SetsValue="true">
+      <Value xsi:type="xsd:int">6</Value>
+    </Variable>
+    <Variable Type="float" Name="ControlLeft10.Y" SetsValue="true">
+      <Value xsi:type="xsd:float">117</Value>
+    </Variable>
+    <Variable Type="PositionUnitType" Name="ControlLeft10.YUnits" SetsValue="true">
+      <Value xsi:type="xsd:int">7</Value>
+    </Variable>
+    <Variable Type="float" Name="ControlLeft2.Height" SetsValue="true">
+      <Value xsi:type="xsd:float">24</Value>
+    </Variable>
+    <Variable Type="string" Name="ControlLeft2.Text" SetsValue="true">
+      <Value xsi:type="xsd:string">Confirm / Advance Dialogue</Value>
+    </Variable>
+    <Variable Type="bool" Name="ControlLeft2.Visible" SetsValue="true">
+      <Value xsi:type="xsd:boolean">false</Value>
+    </Variable>
+    <Variable Type="float" Name="ControlLeft2.Width" SetsValue="true">
+      <Value xsi:type="xsd:float">430</Value>
+    </Variable>
+    <Variable Type="float" Name="ControlLeft2.X" SetsValue="true">
+      <Value xsi:type="xsd:float">-445</Value>
+    </Variable>
+    <Variable Type="PositionUnitType" Name="ControlLeft2.XUnits" SetsValue="true">
+      <Value xsi:type="xsd:int">6</Value>
+    </Variable>
+    <Variable Type="float" Name="ControlLeft2.Y" SetsValue="true">
+      <Value xsi:type="xsd:float">-107</Value>
+    </Variable>
+    <Variable Type="PositionUnitType" Name="ControlLeft2.YUnits" SetsValue="true">
+      <Value xsi:type="xsd:int">7</Value>
+    </Variable>
+    <Variable Type="float" Name="ControlLeft3.Height" SetsValue="true">
+      <Value xsi:type="xsd:float">24</Value>
+    </Variable>
+    <Variable Type="string" Name="ControlLeft3.Text" SetsValue="true">
+      <Value xsi:type="xsd:string">Move Up</Value>
+    </Variable>
+    <Variable Type="bool" Name="ControlLeft3.Visible" SetsValue="true">
+      <Value xsi:type="xsd:boolean">false</Value>
+    </Variable>
+    <Variable Type="float" Name="ControlLeft3.Width" SetsValue="true">
+      <Value xsi:type="xsd:float">430</Value>
+    </Variable>
+    <Variable Type="float" Name="ControlLeft3.X" SetsValue="true">
+      <Value xsi:type="xsd:float">-445</Value>
+    </Variable>
+    <Variable Type="PositionUnitType" Name="ControlLeft3.XUnits" SetsValue="true">
+      <Value xsi:type="xsd:int">6</Value>
+    </Variable>
+    <Variable Type="float" Name="ControlLeft3.Y" SetsValue="true">
+      <Value xsi:type="xsd:float">-79</Value>
+    </Variable>
+    <Variable Type="PositionUnitType" Name="ControlLeft3.YUnits" SetsValue="true">
+      <Value xsi:type="xsd:int">7</Value>
+    </Variable>
+    <Variable Type="float" Name="ControlLeft4.Height" SetsValue="true">
+      <Value xsi:type="xsd:float">24</Value>
+    </Variable>
+    <Variable Type="string" Name="ControlLeft4.Text" SetsValue="true">
+      <Value xsi:type="xsd:string">Move Down</Value>
+    </Variable>
+    <Variable Type="bool" Name="ControlLeft4.Visible" SetsValue="true">
+      <Value xsi:type="xsd:boolean">false</Value>
+    </Variable>
+    <Variable Type="float" Name="ControlLeft4.Width" SetsValue="true">
+      <Value xsi:type="xsd:float">430</Value>
+    </Variable>
+    <Variable Type="float" Name="ControlLeft4.X" SetsValue="true">
+      <Value xsi:type="xsd:float">-445</Value>
+    </Variable>
+    <Variable Type="PositionUnitType" Name="ControlLeft4.XUnits" SetsValue="true">
+      <Value xsi:type="xsd:int">6</Value>
+    </Variable>
+    <Variable Type="float" Name="ControlLeft4.Y" SetsValue="true">
+      <Value xsi:type="xsd:float">-51</Value>
+    </Variable>
+    <Variable Type="PositionUnitType" Name="ControlLeft4.YUnits" SetsValue="true">
+      <Value xsi:type="xsd:int">7</Value>
+    </Variable>
+    <Variable Type="float" Name="ControlLeft5.Height" SetsValue="true">
+      <Value xsi:type="xsd:float">24</Value>
+    </Variable>
+    <Variable Type="string" Name="ControlLeft5.Text" SetsValue="true">
+      <Value xsi:type="xsd:string">Move Left</Value>
+    </Variable>
+    <Variable Type="bool" Name="ControlLeft5.Visible" SetsValue="true">
+      <Value xsi:type="xsd:boolean">false</Value>
+    </Variable>
+    <Variable Type="float" Name="ControlLeft5.Width" SetsValue="true">
+      <Value xsi:type="xsd:float">430</Value>
+    </Variable>
+    <Variable Type="float" Name="ControlLeft5.X" SetsValue="true">
+      <Value xsi:type="xsd:float">-445</Value>
+    </Variable>
+    <Variable Type="PositionUnitType" Name="ControlLeft5.XUnits" SetsValue="true">
+      <Value xsi:type="xsd:int">6</Value>
+    </Variable>
+    <Variable Type="float" Name="ControlLeft5.Y" SetsValue="true">
+      <Value xsi:type="xsd:float">-23</Value>
+    </Variable>
+    <Variable Type="PositionUnitType" Name="ControlLeft5.YUnits" SetsValue="true">
+      <Value xsi:type="xsd:int">7</Value>
+    </Variable>
+    <Variable Type="float" Name="ControlLeft6.Height" SetsValue="true">
+      <Value xsi:type="xsd:float">24</Value>
+    </Variable>
+    <Variable Type="string" Name="ControlLeft6.Text" SetsValue="true">
+      <Value xsi:type="xsd:string">Move Right</Value>
+    </Variable>
+    <Variable Type="bool" Name="ControlLeft6.Visible" SetsValue="true">
+      <Value xsi:type="xsd:boolean">false</Value>
+    </Variable>
+    <Variable Type="float" Name="ControlLeft6.Width" SetsValue="true">
+      <Value xsi:type="xsd:float">430</Value>
+    </Variable>
+    <Variable Type="float" Name="ControlLeft6.X" SetsValue="true">
+      <Value xsi:type="xsd:float">-445</Value>
+    </Variable>
+    <Variable Type="PositionUnitType" Name="ControlLeft6.XUnits" SetsValue="true">
+      <Value xsi:type="xsd:int">6</Value>
+    </Variable>
+    <Variable Type="float" Name="ControlLeft6.Y" SetsValue="true">
+      <Value xsi:type="xsd:float">5</Value>
+    </Variable>
+    <Variable Type="PositionUnitType" Name="ControlLeft6.YUnits" SetsValue="true">
+      <Value xsi:type="xsd:int">7</Value>
+    </Variable>
+    <Variable Type="float" Name="ControlLeft7.Height" SetsValue="true">
+      <Value xsi:type="xsd:float">24</Value>
+    </Variable>
+    <Variable Type="string" Name="ControlLeft7.Text" SetsValue="true">
+      <Value xsi:type="xsd:string">Toggle Inventory</Value>
+    </Variable>
+    <Variable Type="bool" Name="ControlLeft7.Visible" SetsValue="true">
+      <Value xsi:type="xsd:boolean">false</Value>
+    </Variable>
+    <Variable Type="float" Name="ControlLeft7.Width" SetsValue="true">
+      <Value xsi:type="xsd:float">430</Value>
+    </Variable>
+    <Variable Type="float" Name="ControlLeft7.X" SetsValue="true">
+      <Value xsi:type="xsd:float">-445</Value>
+    </Variable>
+    <Variable Type="PositionUnitType" Name="ControlLeft7.XUnits" SetsValue="true">
+      <Value xsi:type="xsd:int">6</Value>
+    </Variable>
+    <Variable Type="float" Name="ControlLeft7.Y" SetsValue="true">
+      <Value xsi:type="xsd:float">33</Value>
+    </Variable>
+    <Variable Type="PositionUnitType" Name="ControlLeft7.YUnits" SetsValue="true">
+      <Value xsi:type="xsd:int">7</Value>
+    </Variable>
+    <Variable Type="float" Name="ControlLeft8.Height" SetsValue="true">
+      <Value xsi:type="xsd:float">24</Value>
+    </Variable>
+    <Variable Type="string" Name="ControlLeft8.Text" SetsValue="true">
+      <Value xsi:type="xsd:string">Drop Selected Item</Value>
+    </Variable>
+    <Variable Type="bool" Name="ControlLeft8.Visible" SetsValue="true">
+      <Value xsi:type="xsd:boolean">false</Value>
+    </Variable>
+    <Variable Type="float" Name="ControlLeft8.Width" SetsValue="true">
+      <Value xsi:type="xsd:float">430</Value>
+    </Variable>
+    <Variable Type="float" Name="ControlLeft8.X" SetsValue="true">
+      <Value xsi:type="xsd:float">-445</Value>
+    </Variable>
+    <Variable Type="PositionUnitType" Name="ControlLeft8.XUnits" SetsValue="true">
+      <Value xsi:type="xsd:int">6</Value>
+    </Variable>
+    <Variable Type="float" Name="ControlLeft8.Y" SetsValue="true">
+      <Value xsi:type="xsd:float">61</Value>
+    </Variable>
+    <Variable Type="PositionUnitType" Name="ControlLeft8.YUnits" SetsValue="true">
+      <Value xsi:type="xsd:int">7</Value>
+    </Variable>
+    <Variable Type="float" Name="ControlLeft9.Height" SetsValue="true">
+      <Value xsi:type="xsd:float">24</Value>
+    </Variable>
+    <Variable Type="string" Name="ControlLeft9.Text" SetsValue="true">
+      <Value xsi:type="xsd:string">Cycle Camera Zoom</Value>
+    </Variable>
+    <Variable Type="bool" Name="ControlLeft9.Visible" SetsValue="true">
+      <Value xsi:type="xsd:boolean">false</Value>
+    </Variable>
+    <Variable Type="float" Name="ControlLeft9.Width" SetsValue="true">
+      <Value xsi:type="xsd:float">430</Value>
+    </Variable>
+    <Variable Type="float" Name="ControlLeft9.X" SetsValue="true">
+      <Value xsi:type="xsd:float">-445</Value>
+    </Variable>
+    <Variable Type="PositionUnitType" Name="ControlLeft9.XUnits" SetsValue="true">
+      <Value xsi:type="xsd:int">6</Value>
+    </Variable>
+    <Variable Type="float" Name="ControlLeft9.Y" SetsValue="true">
+      <Value xsi:type="xsd:float">89</Value>
+    </Variable>
+    <Variable Type="PositionUnitType" Name="ControlLeft9.YUnits" SetsValue="true">
+      <Value xsi:type="xsd:int">7</Value>
+    </Variable>
+    <Variable Type="float" Name="ControlRight1.Height" SetsValue="true">
+      <Value xsi:type="xsd:float">24</Value>
+    </Variable>
+    <Variable Type="string" Name="ControlRight1.Text" SetsValue="true">
+      <Value xsi:type="xsd:string">Hotbar Slot 1</Value>
+    </Variable>
+    <Variable Type="bool" Name="ControlRight1.Visible" SetsValue="true">
+      <Value xsi:type="xsd:boolean">false</Value>
+    </Variable>
+    <Variable Type="float" Name="ControlRight1.Width" SetsValue="true">
+      <Value xsi:type="xsd:float">430</Value>
+    </Variable>
+    <Variable Type="float" Name="ControlRight1.X" SetsValue="true">
+      <Value xsi:type="xsd:float">15</Value>
+    </Variable>
+    <Variable Type="PositionUnitType" Name="ControlRight1.XUnits" SetsValue="true">
+      <Value xsi:type="xsd:int">6</Value>
+    </Variable>
+    <Variable Type="float" Name="ControlRight1.Y" SetsValue="true">
+      <Value xsi:type="xsd:float">-135</Value>
+    </Variable>
+    <Variable Type="PositionUnitType" Name="ControlRight1.YUnits" SetsValue="true">
+      <Value xsi:type="xsd:int">7</Value>
+    </Variable>
+    <Variable Type="float" Name="ControlRight10.Height" SetsValue="true">
+      <Value xsi:type="xsd:float">24</Value>
+    </Variable>
+    <Variable Type="string" Name="ControlRight10.Text" SetsValue="true">
+      <Value xsi:type="xsd:string">Hotbar Slot 0</Value>
+    </Variable>
+    <Variable Type="bool" Name="ControlRight10.Visible" SetsValue="true">
+      <Value xsi:type="xsd:boolean">false</Value>
+    </Variable>
+    <Variable Type="float" Name="ControlRight10.Width" SetsValue="true">
+      <Value xsi:type="xsd:float">430</Value>
+    </Variable>
+    <Variable Type="float" Name="ControlRight10.X" SetsValue="true">
+      <Value xsi:type="xsd:float">15</Value>
+    </Variable>
+    <Variable Type="PositionUnitType" Name="ControlRight10.XUnits" SetsValue="true">
+      <Value xsi:type="xsd:int">6</Value>
+    </Variable>
+    <Variable Type="float" Name="ControlRight10.Y" SetsValue="true">
+      <Value xsi:type="xsd:float">117</Value>
+    </Variable>
+    <Variable Type="PositionUnitType" Name="ControlRight10.YUnits" SetsValue="true">
+      <Value xsi:type="xsd:int">7</Value>
+    </Variable>
+    <Variable Type="float" Name="ControlRight2.Height" SetsValue="true">
+      <Value xsi:type="xsd:float">24</Value>
+    </Variable>
+    <Variable Type="string" Name="ControlRight2.Text" SetsValue="true">
+      <Value xsi:type="xsd:string">Hotbar Slot 2</Value>
+    </Variable>
+    <Variable Type="bool" Name="ControlRight2.Visible" SetsValue="true">
+      <Value xsi:type="xsd:boolean">false</Value>
+    </Variable>
+    <Variable Type="float" Name="ControlRight2.Width" SetsValue="true">
+      <Value xsi:type="xsd:float">430</Value>
+    </Variable>
+    <Variable Type="float" Name="ControlRight2.X" SetsValue="true">
+      <Value xsi:type="xsd:float">15</Value>
+    </Variable>
+    <Variable Type="PositionUnitType" Name="ControlRight2.XUnits" SetsValue="true">
+      <Value xsi:type="xsd:int">6</Value>
+    </Variable>
+    <Variable Type="float" Name="ControlRight2.Y" SetsValue="true">
+      <Value xsi:type="xsd:float">-107</Value>
+    </Variable>
+    <Variable Type="PositionUnitType" Name="ControlRight2.YUnits" SetsValue="true">
+      <Value xsi:type="xsd:int">7</Value>
+    </Variable>
+    <Variable Type="float" Name="ControlRight3.Height" SetsValue="true">
+      <Value xsi:type="xsd:float">24</Value>
+    </Variable>
+    <Variable Type="string" Name="ControlRight3.Text" SetsValue="true">
+      <Value xsi:type="xsd:string">Hotbar Slot 3</Value>
+    </Variable>
+    <Variable Type="bool" Name="ControlRight3.Visible" SetsValue="true">
+      <Value xsi:type="xsd:boolean">false</Value>
+    </Variable>
+    <Variable Type="float" Name="ControlRight3.Width" SetsValue="true">
+      <Value xsi:type="xsd:float">430</Value>
+    </Variable>
+    <Variable Type="float" Name="ControlRight3.X" SetsValue="true">
+      <Value xsi:type="xsd:float">15</Value>
+    </Variable>
+    <Variable Type="PositionUnitType" Name="ControlRight3.XUnits" SetsValue="true">
+      <Value xsi:type="xsd:int">6</Value>
+    </Variable>
+    <Variable Type="float" Name="ControlRight3.Y" SetsValue="true">
+      <Value xsi:type="xsd:float">-79</Value>
+    </Variable>
+    <Variable Type="PositionUnitType" Name="ControlRight3.YUnits" SetsValue="true">
+      <Value xsi:type="xsd:int">7</Value>
+    </Variable>
+    <Variable Type="float" Name="ControlRight4.Height" SetsValue="true">
+      <Value xsi:type="xsd:float">24</Value>
+    </Variable>
+    <Variable Type="string" Name="ControlRight4.Text" SetsValue="true">
+      <Value xsi:type="xsd:string">Hotbar Slot 4</Value>
+    </Variable>
+    <Variable Type="bool" Name="ControlRight4.Visible" SetsValue="true">
+      <Value xsi:type="xsd:boolean">false</Value>
+    </Variable>
+    <Variable Type="float" Name="ControlRight4.Width" SetsValue="true">
+      <Value xsi:type="xsd:float">430</Value>
+    </Variable>
+    <Variable Type="float" Name="ControlRight4.X" SetsValue="true">
+      <Value xsi:type="xsd:float">15</Value>
+    </Variable>
+    <Variable Type="PositionUnitType" Name="ControlRight4.XUnits" SetsValue="true">
+      <Value xsi:type="xsd:int">6</Value>
+    </Variable>
+    <Variable Type="float" Name="ControlRight4.Y" SetsValue="true">
+      <Value xsi:type="xsd:float">-51</Value>
+    </Variable>
+    <Variable Type="PositionUnitType" Name="ControlRight4.YUnits" SetsValue="true">
+      <Value xsi:type="xsd:int">7</Value>
+    </Variable>
+    <Variable Type="float" Name="ControlRight5.Height" SetsValue="true">
+      <Value xsi:type="xsd:float">24</Value>
+    </Variable>
+    <Variable Type="string" Name="ControlRight5.Text" SetsValue="true">
+      <Value xsi:type="xsd:string">Hotbar Slot 5</Value>
+    </Variable>
+    <Variable Type="bool" Name="ControlRight5.Visible" SetsValue="true">
+      <Value xsi:type="xsd:boolean">false</Value>
+    </Variable>
+    <Variable Type="float" Name="ControlRight5.Width" SetsValue="true">
+      <Value xsi:type="xsd:float">430</Value>
+    </Variable>
+    <Variable Type="float" Name="ControlRight5.X" SetsValue="true">
+      <Value xsi:type="xsd:float">15</Value>
+    </Variable>
+    <Variable Type="PositionUnitType" Name="ControlRight5.XUnits" SetsValue="true">
+      <Value xsi:type="xsd:int">6</Value>
+    </Variable>
+    <Variable Type="float" Name="ControlRight5.Y" SetsValue="true">
+      <Value xsi:type="xsd:float">-23</Value>
+    </Variable>
+    <Variable Type="PositionUnitType" Name="ControlRight5.YUnits" SetsValue="true">
+      <Value xsi:type="xsd:int">7</Value>
+    </Variable>
+    <Variable Type="float" Name="ControlRight6.Height" SetsValue="true">
+      <Value xsi:type="xsd:float">24</Value>
+    </Variable>
+    <Variable Type="string" Name="ControlRight6.Text" SetsValue="true">
+      <Value xsi:type="xsd:string">Hotbar Slot 6</Value>
+    </Variable>
+    <Variable Type="bool" Name="ControlRight6.Visible" SetsValue="true">
+      <Value xsi:type="xsd:boolean">false</Value>
+    </Variable>
+    <Variable Type="float" Name="ControlRight6.Width" SetsValue="true">
+      <Value xsi:type="xsd:float">430</Value>
+    </Variable>
+    <Variable Type="float" Name="ControlRight6.X" SetsValue="true">
+      <Value xsi:type="xsd:float">15</Value>
+    </Variable>
+    <Variable Type="PositionUnitType" Name="ControlRight6.XUnits" SetsValue="true">
+      <Value xsi:type="xsd:int">6</Value>
+    </Variable>
+    <Variable Type="float" Name="ControlRight6.Y" SetsValue="true">
+      <Value xsi:type="xsd:float">5</Value>
+    </Variable>
+    <Variable Type="PositionUnitType" Name="ControlRight6.YUnits" SetsValue="true">
+      <Value xsi:type="xsd:int">7</Value>
+    </Variable>
+    <Variable Type="float" Name="ControlRight7.Height" SetsValue="true">
+      <Value xsi:type="xsd:float">24</Value>
+    </Variable>
+    <Variable Type="string" Name="ControlRight7.Text" SetsValue="true">
+      <Value xsi:type="xsd:string">Hotbar Slot 7</Value>
+    </Variable>
+    <Variable Type="bool" Name="ControlRight7.Visible" SetsValue="true">
+      <Value xsi:type="xsd:boolean">false</Value>
+    </Variable>
+    <Variable Type="float" Name="ControlRight7.Width" SetsValue="true">
+      <Value xsi:type="xsd:float">430</Value>
+    </Variable>
+    <Variable Type="float" Name="ControlRight7.X" SetsValue="true">
+      <Value xsi:type="xsd:float">15</Value>
+    </Variable>
+    <Variable Type="PositionUnitType" Name="ControlRight7.XUnits" SetsValue="true">
+      <Value xsi:type="xsd:int">6</Value>
+    </Variable>
+    <Variable Type="float" Name="ControlRight7.Y" SetsValue="true">
+      <Value xsi:type="xsd:float">33</Value>
+    </Variable>
+    <Variable Type="PositionUnitType" Name="ControlRight7.YUnits" SetsValue="true">
+      <Value xsi:type="xsd:int">7</Value>
+    </Variable>
+    <Variable Type="float" Name="ControlRight8.Height" SetsValue="true">
+      <Value xsi:type="xsd:float">24</Value>
+    </Variable>
+    <Variable Type="string" Name="ControlRight8.Text" SetsValue="true">
+      <Value xsi:type="xsd:string">Hotbar Slot 8</Value>
+    </Variable>
+    <Variable Type="bool" Name="ControlRight8.Visible" SetsValue="true">
+      <Value xsi:type="xsd:boolean">false</Value>
+    </Variable>
+    <Variable Type="float" Name="ControlRight8.Width" SetsValue="true">
+      <Value xsi:type="xsd:float">430</Value>
+    </Variable>
+    <Variable Type="float" Name="ControlRight8.X" SetsValue="true">
+      <Value xsi:type="xsd:float">15</Value>
+    </Variable>
+    <Variable Type="PositionUnitType" Name="ControlRight8.XUnits" SetsValue="true">
+      <Value xsi:type="xsd:int">6</Value>
+    </Variable>
+    <Variable Type="float" Name="ControlRight8.Y" SetsValue="true">
+      <Value xsi:type="xsd:float">61</Value>
+    </Variable>
+    <Variable Type="PositionUnitType" Name="ControlRight8.YUnits" SetsValue="true">
+      <Value xsi:type="xsd:int">7</Value>
+    </Variable>
+    <Variable Type="float" Name="ControlRight9.Height" SetsValue="true">
+      <Value xsi:type="xsd:float">24</Value>
+    </Variable>
+    <Variable Type="string" Name="ControlRight9.Text" SetsValue="true">
+      <Value xsi:type="xsd:string">Hotbar Slot 9</Value>
+    </Variable>
+    <Variable Type="bool" Name="ControlRight9.Visible" SetsValue="true">
+      <Value xsi:type="xsd:boolean">false</Value>
+    </Variable>
+    <Variable Type="float" Name="ControlRight9.Width" SetsValue="true">
+      <Value xsi:type="xsd:float">430</Value>
+    </Variable>
+    <Variable Type="float" Name="ControlRight9.X" SetsValue="true">
+      <Value xsi:type="xsd:float">15</Value>
+    </Variable>
+    <Variable Type="PositionUnitType" Name="ControlRight9.XUnits" SetsValue="true">
+      <Value xsi:type="xsd:int">6</Value>
+    </Variable>
+    <Variable Type="float" Name="ControlRight9.Y" SetsValue="true">
+      <Value xsi:type="xsd:float">89</Value>
+    </Variable>
+    <Variable Type="PositionUnitType" Name="ControlRight9.YUnits" SetsValue="true">
+      <Value xsi:type="xsd:int">7</Value>
+    </Variable>
+    <Variable Type="int" Name="ControlsEntry.Blue" SetsValue="true">
+      <Value xsi:type="xsd:int">0</Value>
+    </Variable>
+    <Variable Type="int" Name="ControlsEntry.Green" SetsValue="true">
+      <Value xsi:type="xsd:int">197</Value>
+    </Variable>
+    <Variable Type="float" Name="ControlsEntry.Height" SetsValue="true">
+      <Value xsi:type="xsd:float">50</Value>
+    </Variable>
+    <Variable Type="int" Name="ControlsEntry.Red" SetsValue="true">
+      <Value xsi:type="xsd:int">255</Value>
+    </Variable>
+    <Variable Type="float" Name="ControlsEntry.Width" SetsValue="true">
+      <Value xsi:type="xsd:float">250</Value>
+    </Variable>
+    <Variable Type="float" Name="ControlsEntry.X" SetsValue="true">
+      <Value xsi:type="xsd:float">-325</Value>
+    </Variable>
+    <Variable Type="HorizontalAlignment" Name="ControlsEntry.XOrigin" SetsValue="true">
+      <Value xsi:type="xsd:int">1</Value>
+    </Variable>
+    <Variable Type="PositionUnitType" Name="ControlsEntry.XUnits" SetsValue="true">
+      <Value xsi:type="xsd:int">6</Value>
+    </Variable>
+    <Variable Type="float" Name="ControlsEntry.Y" SetsValue="true">
+      <Value xsi:type="xsd:float">-70</Value>
+    </Variable>
+    <Variable Type="VerticalAlignment" Name="ControlsEntry.YOrigin" SetsValue="true">
+      <Value xsi:type="xsd:int">2</Value>
+    </Variable>
+    <Variable Type="PositionUnitType" Name="ControlsEntry.YUnits" SetsValue="true">
+      <Value xsi:type="xsd:int">7</Value>
+    </Variable>
+    <Variable Type="float" Name="ControlsHeader.FontScale" SetsValue="true">
+      <Value xsi:type="xsd:float">1.5</Value>
+    </Variable>
+    <Variable Type="float" Name="ControlsHeader.Height" SetsValue="true">
+      <Value xsi:type="xsd:float">30</Value>
+    </Variable>
+    <Variable Type="string" Name="ControlsHeader.Text" SetsValue="true">
+      <Value xsi:type="xsd:string">Controls (click to return to settings)</Value>
+    </Variable>
+    <Variable Type="bool" Name="ControlsHeader.Visible" SetsValue="true">
+      <Value xsi:type="xsd:boolean">false</Value>
+    </Variable>
+    <Variable Type="float" Name="ControlsHeader.Width" SetsValue="true">
+      <Value xsi:type="xsd:float">900</Value>
+    </Variable>
+    <Variable Type="float" Name="ControlsHeader.X" SetsValue="true">
+      <Value xsi:type="xsd:float">-445</Value>
+    </Variable>
+    <Variable Type="PositionUnitType" Name="ControlsHeader.XUnits" SetsValue="true">
+      <Value xsi:type="xsd:int">6</Value>
+    </Variable>
+    <Variable Type="float" Name="ControlsHeader.Y" SetsValue="true">
+      <Value xsi:type="xsd:float">-175</Value>
+    </Variable>
+    <Variable Type="PositionUnitType" Name="ControlsHeader.YUnits" SetsValue="true">
+      <Value xsi:type="xsd:int">7</Value>
+    </Variable>
+    <Variable Type="float" Name="ControlsStatus.FontScale" SetsValue="true">
+      <Value xsi:type="xsd:float">0.9</Value>
+    </Variable>
+    <Variable Type="float" Name="ControlsStatus.Height" SetsValue="true">
+      <Value xsi:type="xsd:float">24</Value>
+    </Variable>
+    <Variable Type="string" Name="ControlsStatus.Text" SetsValue="true">
+      <Value xsi:type="xsd:string">Select an action, then press a key. Escape cancels.</Value>
+    </Variable>
+    <Variable Type="bool" Name="ControlsStatus.Visible" SetsValue="true">
+      <Value xsi:type="xsd:boolean">false</Value>
+    </Variable>
+    <Variable Type="float" Name="ControlsStatus.Width" SetsValue="true">
+      <Value xsi:type="xsd:float">900</Value>
+    </Variable>
+    <Variable Type="float" Name="ControlsStatus.X" SetsValue="true">
+      <Value xsi:type="xsd:float">-445</Value>
+    </Variable>
+    <Variable Type="PositionUnitType" Name="ControlsStatus.XUnits" SetsValue="true">
+      <Value xsi:type="xsd:int">6</Value>
+    </Variable>
+    <Variable Type="float" Name="ControlsStatus.Y" SetsValue="true">
+      <Value xsi:type="xsd:float">170</Value>
+    </Variable>
+    <Variable Type="PositionUnitType" Name="ControlsStatus.YUnits" SetsValue="true">
+      <Value xsi:type="xsd:int">7</Value>
+    </Variable>
+    <Variable Type="int" Name="FullscreenToggle.Blue" SetsValue="true">
+      <Value xsi:type="xsd:int">0</Value>
+    </Variable>
+    <Variable Type="int" Name="FullscreenToggle.Green" SetsValue="true">
+      <Value xsi:type="xsd:int">197</Value>
+    </Variable>
+    <Variable Type="float" Name="FullscreenToggle.Height" SetsValue="true">
+      <Value xsi:type="xsd:float">50</Value>
+    </Variable>
+    <Variable Type="int" Name="FullscreenToggle.Red" SetsValue="true">
+      <Value xsi:type="xsd:int">255</Value>
+    </Variable>
+    <Variable Type="float" Name="FullscreenToggle.Width" SetsValue="true">
+      <Value xsi:type="xsd:float">250</Value>
+    </Variable>
+    <Variable Type="float" Name="FullscreenToggle.X" SetsValue="true">
+      <Value xsi:type="xsd:float">-325</Value>
+    </Variable>
+    <Variable Type="HorizontalAlignment" Name="FullscreenToggle.XOrigin" SetsValue="true">
+      <Value xsi:type="xsd:int">1</Value>
+    </Variable>
+    <Variable Type="PositionUnitType" Name="FullscreenToggle.XUnits" SetsValue="true">
+      <Value xsi:type="xsd:int">6</Value>
+    </Variable>
+    <Variable Type="float" Name="FullscreenToggle.Y" SetsValue="true">
+      <Value xsi:type="xsd:float">-40</Value>
+    </Variable>
+    <Variable Type="VerticalAlignment" Name="FullscreenToggle.YOrigin" SetsValue="true">
+      <Value xsi:type="xsd:int">1</Value>
+    </Variable>
+    <Variable Type="PositionUnitType" Name="FullscreenToggle.YUnits" SetsValue="true">
+      <Value xsi:type="xsd:int">7</Value>
+    </Variable>
+    <Variable Type="int" Name="Res1280x720.Blue" SetsValue="true">
+      <Value xsi:type="xsd:int">0</Value>
+    </Variable>
+    <Variable Type="int" Name="Res1280x720.Green" SetsValue="true">
+      <Value xsi:type="xsd:int">197</Value>
+    </Variable>
+    <Variable Type="float" Name="Res1280x720.Height" SetsValue="true">
+      <Value xsi:type="xsd:float">32</Value>
+    </Variable>
+    <Variable Type="int" Name="Res1280x720.Red" SetsValue="true">
+      <Value xsi:type="xsd:int">255</Value>
+    </Variable>
+    <Variable Type="float" Name="Res1280x720.Width" SetsValue="true">
+      <Value xsi:type="xsd:float">160</Value>
+    </Variable>
+    <Variable Type="float" Name="Res1280x720.X" SetsValue="true">
+      <Value xsi:type="xsd:float">200</Value>
+    </Variable>
+    <Variable Type="PositionUnitType" Name="Res1280x720.XUnits" SetsValue="true">
+      <Value xsi:type="xsd:int">6</Value>
+    </Variable>
+    <Variable Type="float" Name="Res1280x720.Y" SetsValue="true">
+      <Value xsi:type="xsd:float">-150</Value>
+    </Variable>
+    <Variable Type="PositionUnitType" Name="Res1280x720.YUnits" SetsValue="true">
+      <Value xsi:type="xsd:int">7</Value>
+    </Variable>
+    <Variable Type="int" Name="Res1920x1080.Blue" SetsValue="true">
+      <Value xsi:type="xsd:int">0</Value>
+    </Variable>
+    <Variable Type="int" Name="Res1920x1080.Green" SetsValue="true">
+      <Value xsi:type="xsd:int">197</Value>
+    </Variable>
+    <Variable Type="float" Name="Res1920x1080.Height" SetsValue="true">
+      <Value xsi:type="xsd:float">32</Value>
+    </Variable>
+    <Variable Type="int" Name="Res1920x1080.Red" SetsValue="true">
+      <Value xsi:type="xsd:int">255</Value>
+    </Variable>
+    <Variable Type="float" Name="Res1920x1080.Width" SetsValue="true">
+      <Value xsi:type="xsd:float">160</Value>
+    </Variable>
+    <Variable Type="float" Name="Res1920x1080.X" SetsValue="true">
+      <Value xsi:type="xsd:float">200</Value>
+    </Variable>
+    <Variable Type="PositionUnitType" Name="Res1920x1080.XUnits" SetsValue="true">
+      <Value xsi:type="xsd:int">6</Value>
+    </Variable>
+    <Variable Type="float" Name="Res1920x1080.Y" SetsValue="true">
+      <Value xsi:type="xsd:float">-100</Value>
+    </Variable>
+    <Variable Type="PositionUnitType" Name="Res1920x1080.YUnits" SetsValue="true">
+      <Value xsi:type="xsd:int">7</Value>
+    </Variable>
+    <Variable Type="int" Name="Res2560x1440.Blue" SetsValue="true">
+      <Value xsi:type="xsd:int">0</Value>
+    </Variable>
+    <Variable Type="int" Name="Res2560x1440.Green" SetsValue="true">
+      <Value xsi:type="xsd:int">197</Value>
+    </Variable>
+    <Variable Type="float" Name="Res2560x1440.Height" SetsValue="true">
+      <Value xsi:type="xsd:float">32</Value>
+    </Variable>
+    <Variable Type="int" Name="Res2560x1440.Red" SetsValue="true">
+      <Value xsi:type="xsd:int">255</Value>
+    </Variable>
+    <Variable Type="float" Name="Res2560x1440.Width" SetsValue="true">
+      <Value xsi:type="xsd:float">160</Value>
+    </Variable>
+    <Variable Type="float" Name="Res2560x1440.X" SetsValue="true">
+      <Value xsi:type="xsd:float">200</Value>
+    </Variable>
+    <Variable Type="PositionUnitType" Name="Res2560x1440.XUnits" SetsValue="true">
+      <Value xsi:type="xsd:int">6</Value>
+    </Variable>
+    <Variable Type="float" Name="Res2560x1440.Y" SetsValue="true">
+      <Value xsi:type="xsd:float">-50</Value>
+    </Variable>
+    <Variable Type="PositionUnitType" Name="Res2560x1440.YUnits" SetsValue="true">
+      <Value xsi:type="xsd:int">7</Value>
+    </Variable>
+    <Variable Type="int" Name="Res3840x2160.Blue" SetsValue="true">
+      <Value xsi:type="xsd:int">0</Value>
+    </Variable>
+    <Variable Type="int" Name="Res3840x2160.Green" SetsValue="true">
+      <Value xsi:type="xsd:int">197</Value>
+    </Variable>
+    <Variable Type="float" Name="Res3840x2160.Height" SetsValue="true">
+      <Value xsi:type="xsd:float">32</Value>
+    </Variable>
+    <Variable Type="int" Name="Res3840x2160.Red" SetsValue="true">
+      <Value xsi:type="xsd:int">255</Value>
+    </Variable>
+    <Variable Type="float" Name="Res3840x2160.Width" SetsValue="true">
+      <Value xsi:type="xsd:float">160</Value>
+    </Variable>
+    <Variable Type="float" Name="Res3840x2160.X" SetsValue="true">
+      <Value xsi:type="xsd:float">200</Value>
+    </Variable>
+    <Variable Type="PositionUnitType" Name="Res3840x2160.XUnits" SetsValue="true">
+      <Value xsi:type="xsd:int">6</Value>
+    </Variable>
+    <Variable Type="float" Name="Res3840x2160.Y" SetsValue="true">
+      <Value xsi:type="xsd:float">0</Value>
+    </Variable>
+    <Variable Type="PositionUnitType" Name="Res3840x2160.YUnits" SetsValue="true">
+      <Value xsi:type="xsd:int">7</Value>
+    </Variable>
+    <Variable IsFont="true" Type="string" Name="ResLabel1280x720.Font" SetsValue="true">
+      <Value xsi:type="xsd:string">Bahnschrift SemiBold</Value>
+    </Variable>
+    <Variable Type="HorizontalAlignment" Name="ResLabel1280x720.HorizontalAlignment" SetsValue="true">
+      <Value xsi:type="xsd:int">0</Value>
+    </Variable>
+    <Variable Type="string" Name="ResLabel1280x720.Parent" SetsValue="true">
+      <Value xsi:type="xsd:string">Res1280x720</Value>
+    </Variable>
+    <Variable Type="string" Name="ResLabel1280x720.Text" SetsValue="true">
+      <Value xsi:type="xsd:string">1280 x 720
+</Value>
+    </Variable>
+    <Variable Type="bool" Name="ResLabel1280x720.UseFontSmoothing" SetsValue="true">
+      <Value xsi:type="xsd:boolean">false</Value>
+    </Variable>
+    <Variable Type="float" Name="ResLabel1280x720.X" SetsValue="true">
+      <Value xsi:type="xsd:float">39</Value>
+    </Variable>
+    <Variable Type="float" Name="ResLabel1280x720.Y" SetsValue="true">
+      <Value xsi:type="xsd:float">7</Value>
+    </Variable>
+    <Variable IsFont="true" Type="string" Name="ResLabel1920x1080.Font" SetsValue="true">
+      <Value xsi:type="xsd:string">Bahnschrift SemiBold</Value>
+    </Variable>
+    <Variable Type="string" Name="ResLabel1920x1080.Parent" SetsValue="true">
+      <Value xsi:type="xsd:string">Res1920x1080</Value>
+    </Variable>
+    <Variable Type="string" Name="ResLabel1920x1080.Text" SetsValue="true">
+      <Value xsi:type="xsd:string">1920 x 1080
+</Value>
+    </Variable>
+    <Variable Type="bool" Name="ResLabel1920x1080.UseFontSmoothing" SetsValue="true">
+      <Value xsi:type="xsd:boolean">false</Value>
+    </Variable>
+    <Variable Type="float" Name="ResLabel1920x1080.X" SetsValue="true">
+      <Value xsi:type="xsd:float">34</Value>
+    </Variable>
+    <Variable Type="float" Name="ResLabel1920x1080.Y" SetsValue="true">
+      <Value xsi:type="xsd:float">7</Value>
+    </Variable>
+    <Variable IsFont="true" Type="string" Name="ResLabel2560x1440.Font" SetsValue="true">
+      <Value xsi:type="xsd:string">Bahnschrift SemiBold</Value>
+    </Variable>
+    <Variable Type="string" Name="ResLabel2560x1440.Parent" SetsValue="true">
+      <Value xsi:type="xsd:string">Res2560x1440</Value>
+    </Variable>
+    <Variable Type="string" Name="ResLabel2560x1440.Text" SetsValue="true">
+      <Value xsi:type="xsd:string">2560 x 1440
+</Value>
+    </Variable>
+    <Variable Type="float" Name="ResLabel2560x1440.X" SetsValue="true">
+      <Value xsi:type="xsd:float">39</Value>
+    </Variable>
+    <Variable Type="float" Name="ResLabel2560x1440.Y" SetsValue="true">
+      <Value xsi:type="xsd:float">5</Value>
+    </Variable>
+    <Variable IsFont="true" Type="string" Name="ResLabel3840x2160.Font" SetsValue="true">
+      <Value xsi:type="xsd:string">Bahnschrift SemiBold</Value>
+    </Variable>
+    <Variable Type="string" Name="ResLabel3840x2160.Parent" SetsValue="true">
+      <Value xsi:type="xsd:string">Res3840x2160</Value>
+    </Variable>
+    <Variable Type="string" Name="ResLabel3840x2160.Text" SetsValue="true">
+      <Value xsi:type="xsd:string">3840 x 2160
+</Value>
+    </Variable>
+    <Variable Type="bool" Name="ResLabel3840x2160.UseFontSmoothing" SetsValue="true">
+      <Value xsi:type="xsd:boolean">false</Value>
+    </Variable>
+    <Variable Type="float" Name="ResLabel3840x2160.X" SetsValue="true">
+      <Value xsi:type="xsd:float">36</Value>
+    </Variable>
+    <Variable Type="float" Name="ResLabel3840x2160.Y" SetsValue="true">
+      <Value xsi:type="xsd:float">7</Value>
+    </Variable>
+    <Variable IsFont="true" Type="string" Name="ResolutionHeaderText.Font" SetsValue="true">
+      <Value xsi:type="xsd:string">Bahnschrift SemiBold</Value>
+    </Variable>
+    <Variable Type="float" Name="ResolutionHeaderText.FontScale" SetsValue="true">
+      <Value xsi:type="xsd:float">2</Value>
+    </Variable>
+    <Variable Type="int" Name="ResolutionHeaderText.FontSize" SetsValue="true">
+      <Value xsi:type="xsd:int">15</Value>
+    </Variable>
+    <Variable Type="float" Name="ResolutionHeaderText.Height" SetsValue="true">
+      <Value xsi:type="xsd:float">25</Value>
+    </Variable>
+    <Variable Type="HorizontalAlignment" Name="ResolutionHeaderText.HorizontalAlignment" SetsValue="true">
+      <Value xsi:type="xsd:int">1</Value>
+    </Variable>
+    <Variable Type="string" Name="ResolutionHeaderText.Text" SetsValue="true">
+      <Value xsi:type="xsd:string">Resolution
+</Value>
+    </Variable>
+    <Variable Type="bool" Name="ResolutionHeaderText.UseFontSmoothing" SetsValue="true">
+      <Value xsi:type="xsd:boolean">false</Value>
+    </Variable>
+    <Variable Type="float" Name="ResolutionHeaderText.Width" SetsValue="true">
+      <Value xsi:type="xsd:float">158</Value>
+    </Variable>
+    <Variable Type="float" Name="ResolutionHeaderText.X" SetsValue="true">
+      <Value xsi:type="xsd:float">199</Value>
+    </Variable>
+    <Variable Type="PositionUnitType" Name="ResolutionHeaderText.XUnits" SetsValue="true">
+      <Value xsi:type="xsd:int">6</Value>
+    </Variable>
+    <Variable Type="float" Name="ResolutionHeaderText.Y" SetsValue="true">
+      <Value xsi:type="xsd:float">-200</Value>
+    </Variable>
+    <Variable Type="PositionUnitType" Name="ResolutionHeaderText.YUnits" SetsValue="true">
+      <Value xsi:type="xsd:int">7</Value>
+    </Variable>
+    <Variable IsFont="true" Type="string" Name="Save.Font" SetsValue="true">
+      <Value xsi:type="xsd:string">Bahnschrift SemiBold</Value>
+    </Variable>
+    <Variable Type="float" Name="Save.FontScale" SetsValue="true">
+      <Value xsi:type="xsd:float">2</Value>
+    </Variable>
+    <Variable Type="float" Name="Save.Height" SetsValue="true">
+      <Value xsi:type="xsd:float">100</Value>
+    </Variable>
+    <Variable Type="DimensionUnitType" Name="Save.HeightUnits" SetsValue="true">
+      <Value xsi:type="xsd:int">1</Value>
+    </Variable>
+    <Variable Type="HorizontalAlignment" Name="Save.HorizontalAlignment" SetsValue="true">
+      <Value xsi:type="xsd:int">1</Value>
+    </Variable>
+    <Variable Type="string" Name="Save.Parent" SetsValue="true">
+      <Value xsi:type="xsd:string">SaveData</Value>
+    </Variable>
+    <Variable Type="string" Name="Save.Text" SetsValue="true">
+      <Value xsi:type="xsd:string">Save
+</Value>
+    </Variable>
+    <Variable Type="bool" Name="Save.UseFontSmoothing" SetsValue="true">
+      <Value xsi:type="xsd:boolean">false</Value>
+    </Variable>
+    <Variable Type="VerticalAlignment" Name="Save.VerticalAlignment" SetsValue="true">
+      <Value xsi:type="xsd:int">0</Value>
+    </Variable>
+    <Variable Type="float" Name="Save.Width" SetsValue="true">
+      <Value xsi:type="xsd:float">100</Value>
+    </Variable>
+    <Variable Type="DimensionUnitType" Name="Save.WidthUnits" SetsValue="true">
+      <Value xsi:type="xsd:int">1</Value>
+    </Variable>
+    <Variable Type="float" Name="Save.X" SetsValue="true">
+      <Value xsi:type="xsd:float">0</Value>
+    </Variable>
+    <Variable Type="HorizontalAlignment" Name="Save.XOrigin" SetsValue="true">
+      <Value xsi:type="xsd:int">1</Value>
+    </Variable>
+    <Variable Type="PositionUnitType" Name="Save.XUnits" SetsValue="true">
+      <Value xsi:type="xsd:int">6</Value>
+    </Variable>
+    <Variable Type="float" Name="Save.Y" SetsValue="true">
+      <Value xsi:type="xsd:float">0</Value>
+    </Variable>
+    <Variable Type="VerticalAlignment" Name="Save.YOrigin" SetsValue="true">
+      <Value xsi:type="xsd:int">1</Value>
+    </Variable>
+    <Variable Type="PositionUnitType" Name="Save.YUnits" SetsValue="true">
+      <Value xsi:type="xsd:int">7</Value>
+    </Variable>
+    <Variable Type="int" Name="SaveData.Blue" SetsValue="true">
+      <Value xsi:type="xsd:int">0</Value>
+    </Variable>
+    <Variable Type="int" Name="SaveData.Green" SetsValue="true">
+      <Value xsi:type="xsd:int">197</Value>
+    </Variable>
+    <Variable Type="float" Name="SaveData.Height" SetsValue="true">
+      <Value xsi:type="xsd:float">50</Value>
+    </Variable>
+    <Variable Type="int" Name="SaveData.Red" SetsValue="true">
+      <Value xsi:type="xsd:int">255</Value>
+    </Variable>
+    <Variable Type="float" Name="SaveData.Width" SetsValue="true">
+      <Value xsi:type="xsd:float">250</Value>
+    </Variable>
+    <Variable Type="float" Name="SaveData.X" SetsValue="true">
+      <Value xsi:type="xsd:float">-325</Value>
+    </Variable>
+    <Variable Type="HorizontalAlignment" Name="SaveData.XOrigin" SetsValue="true">
+      <Value xsi:type="xsd:int">1</Value>
+    </Variable>
+    <Variable Type="PositionUnitType" Name="SaveData.XUnits" SetsValue="true">
+      <Value xsi:type="xsd:int">6</Value>
+    </Variable>
+    <Variable Type="float" Name="SaveData.Y" SetsValue="true">
+      <Value xsi:type="xsd:float">-125</Value>
+    </Variable>
+    <Variable Type="VerticalAlignment" Name="SaveData.YOrigin" SetsValue="true">
+      <Value xsi:type="xsd:int">2</Value>
+    </Variable>
+    <Variable Type="PositionUnitType" Name="SaveData.YUnits" SetsValue="true">
+      <Value xsi:type="xsd:int">7</Value>
+    </Variable>
+    <Variable IsFont="true" Type="string" Name="TextInstance.Font" SetsValue="true">
+      <Value xsi:type="xsd:string">Bahnschrift SemiBold</Value>
+    </Variable>
+    <Variable Type="float" Name="TextInstance.FontScale" SetsValue="true">
+      <Value xsi:type="xsd:float">2</Value>
+    </Variable>
+    <Variable Type="float" Name="TextInstance.Height" SetsValue="true">
+      <Value xsi:type="xsd:float">100</Value>
+    </Variable>
+    <Variable Type="DimensionUnitType" Name="TextInstance.HeightUnits" SetsValue="true">
+      <Value xsi:type="xsd:int">1</Value>
+    </Variable>
+    <Variable Type="HorizontalAlignment" Name="TextInstance.HorizontalAlignment" SetsValue="true">
+      <Value xsi:type="xsd:int">1</Value>
+    </Variable>
+    <Variable Type="string" Name="TextInstance.Parent" SetsValue="true">
+      <Value xsi:type="xsd:string">FullscreenToggle</Value>
+    </Variable>
+    <Variable Type="string" Name="TextInstance.Text" SetsValue="true">
+      <Value xsi:type="xsd:string">Full-screen
+
+</Value>
+    </Variable>
+    <Variable Type="bool" Name="TextInstance.UseFontSmoothing" SetsValue="true">
+      <Value xsi:type="xsd:boolean">false</Value>
+    </Variable>
+    <Variable Type="float" Name="TextInstance.Width" SetsValue="true">
+      <Value xsi:type="xsd:float">100</Value>
+    </Variable>
+    <Variable Type="DimensionUnitType" Name="TextInstance.WidthUnits" SetsValue="true">
+      <Value xsi:type="xsd:int">1</Value>
+    </Variable>
+    <Variable Type="float" Name="TextInstance.X" SetsValue="true">
+      <Value xsi:type="xsd:float">0</Value>
+    </Variable>
+    <Variable Type="HorizontalAlignment" Name="TextInstance.XOrigin" SetsValue="true">
+      <Value xsi:type="xsd:int">1</Value>
+    </Variable>
+    <Variable Type="PositionUnitType" Name="TextInstance.XUnits" SetsValue="true">
+      <Value xsi:type="xsd:int">6</Value>
+    </Variable>
+    <Variable Type="float" Name="TextInstance.Y" SetsValue="true">
+      <Value xsi:type="xsd:float">0</Value>
+    </Variable>
+    <Variable Type="VerticalAlignment" Name="TextInstance.YOrigin" SetsValue="true">
+      <Value xsi:type="xsd:int">1</Value>
+    </Variable>
+    <Variable Type="PositionUnitType" Name="TextInstance.YUnits" SetsValue="true">
+      <Value xsi:type="xsd:int">7</Value>
+    </Variable>
+  </State>
+  <Instance Name="BackgroundInstance" BaseType="Background" />
+  <Instance Name="Save" BaseType="Text" />
+  <Instance Name="Control" BaseType="Text" />
+  <Instance Name="TextInstance" BaseType="Text" />
+  <Instance Name="FullscreenToggle" BaseType="Button" />
+  <Instance Name="SaveData" BaseType="Button" />
+  <Instance Name="ControlsEntry" BaseType="Button" />
+  <Instance Name="ResolutionHeaderText" BaseType="Text" />
+  <Instance Name="Res1280x720" BaseType="Button" />
+  <Instance Name="Res1920x1080" BaseType="Button" />
+  <Instance Name="Res2560x1440" BaseType="Button" />
+  <Instance Name="Res3840x2160" BaseType="Button" />
+  <Instance Name="ControlsHeader" BaseType="Text" />
+  <Instance Name="ControlsStatus" BaseType="Text" />
+  <Instance Name="ControlLeft1" BaseType="Text" />
+  <Instance Name="ControlLeft2" BaseType="Text" />
+  <Instance Name="ControlLeft3" BaseType="Text" />
+  <Instance Name="ControlLeft4" BaseType="Text" />
+  <Instance Name="ControlLeft5" BaseType="Text" />
+  <Instance Name="ControlLeft6" BaseType="Text" />
+  <Instance Name="ControlLeft7" BaseType="Text" />
+  <Instance Name="ControlLeft8" BaseType="Text" />
+  <Instance Name="ControlLeft9" BaseType="Text" />
+  <Instance Name="ControlLeft10" BaseType="Text" />
+  <Instance Name="ControlRight1" BaseType="Text" />
+  <Instance Name="ControlRight2" BaseType="Text" />
+  <Instance Name="ControlRight3" BaseType="Text" />
+  <Instance Name="ControlRight4" BaseType="Text" />
+  <Instance Name="ControlRight5" BaseType="Text" />
+  <Instance Name="ControlRight6" BaseType="Text" />
+  <Instance Name="ControlRight7" BaseType="Text" />
+  <Instance Name="ControlRight8" BaseType="Text" />
+  <Instance Name="ControlRight9" BaseType="Text" />
+  <Instance Name="ControlRight10" BaseType="Text" />
+  <Instance Name="ResLabel1280x720" BaseType="Text" />
+  <Instance Name="ResLabel1920x1080" BaseType="Text" />
+  <Instance Name="ResLabel2560x1440" BaseType="Text" />
+  <Instance Name="ResLabel3840x2160" BaseType="Text" />
+  <Behaviors />
+</ScreenSave>
