@@ -29,7 +29,7 @@ Ground must be tiled with hoe to plant seeds
 
 
 please email cryptidcovesupport@gmail.com for support
-
+or join the discord https://discord.gg/j9pDTm3bt8
 ![alt text](Promo1.png)
 
 ![alt text](Promo2.png)
